@@ -1,6 +1,6 @@
 # TunnelSwitcher Highlights
 
-[English](HIGHLIGHTS.md) · [Русский](HIGHLIGHTS.ru.md) · [Back to README](README.md)
+[English](HIGHLIGHTS.md) · [Русский](HIGHLIGHTS.ru.md) · [Back to README](README.md) · [Download](https://github.com/yurysavitsky/TunnelSwitcher/releases/latest)
 
 **TunnelSwitcher** is a fast native VPN switcher for macOS powered by **OpenConnect** (compatible with Cisco AnyConnect and SAML v2 SSO).
 

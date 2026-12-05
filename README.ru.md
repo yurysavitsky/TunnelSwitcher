@@ -1,6 +1,6 @@
 # TunnelSwitcher
 
-[English](README.md) · [Русский](README.ru.md) · [Ключевые особенности](HIGHLIGHTS.ru.md)
+[English](README.md) · [Русский](README.ru.md) · [Ключевые особенности](HIGHLIGHTS.ru.md) · [Скачать (последний релиз)](https://github.com/yurysavitsky/TunnelSwitcher/releases/latest)
 
 **Fast VPN Tunnel Switcher для macOS** — лёгкое нативное приложение для macOS (окно + Menu Bar) поверх **OpenConnect** (совместимое с Cisco AnyConnect и SAML v2 SSO), которое позволяет подключаться к корпоративному VPN одним тумблером без установки Cisco AnyConnect / Cisco Secure Client.
 
@@ -41,7 +41,7 @@
 
 ## Установка и быстрый старт
 
-1. Скачайте актуальный `.dmg` из раздела **Releases**, откройте его и перетащите **TunnelSwitcher** в папку **Программы (Applications)**.
+1. Скачайте актуальный `.dmg` из раздела [**Releases**](https://github.com/yurysavitsky/TunnelSwitcher/releases/latest), откройте его и перетащите **TunnelSwitcher** в папку **Программы (Applications)**.
 2. Запустите **TunnelSwitcher**.
 3. Нажмите **Configure Helper** один раз. macOS запросит пароль администратора; после этого подключение и отключение работают без него.
 4. Нажмите **+** и добавьте профиль VPN (адрес сервера, логин, пароль и при необходимости TOTP-секрет в формате Base32 или `otpauth://`).
