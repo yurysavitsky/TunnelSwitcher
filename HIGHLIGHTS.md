@@ -10,4 +10,5 @@
 - **One-Toggle Connection with SAML v2 SSO and TOTP** — Works automatically with SAML v2 SSO and classic password + OTP gateways, includes a built-in TOTP generator (Base32 and `otpauth://`), and leaves no browser sessions or cookies behind.
 - **Auto-Reconnect and Connect on Launch** — Restores the connection after a drop with a live status banner and a **Stop** button, and can connect a chosen configuration automatically when the app starts.
 - **Keychain Storage and a Protected System Helper** — Passwords and TOTP secrets stay in the macOS Keychain (viewing them in the editor requires Touch ID or your macOS password), optional server certificate pinning (`pin-sha256`) supports private corporate CAs, and a one-time helper lets you connect and disconnect without an administrator password.
+- **Works Alongside System Proxies** — Does not block VPN connections when a system proxy is enabled.
 - **100% Local, Zero Telemetry, Optional Manual Step** — No analytics or third-party servers, routes and DNS restored cleanly on quit, and an optional **Manual Step** pause before the 2FA code is sent.

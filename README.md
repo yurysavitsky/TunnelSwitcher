@@ -28,6 +28,7 @@ Most macOS tools for AnyConnect-compatible VPNs cover only part of the workflow:
   - Credentials are never shown in connection logs.
   - A one-time system helper lets your macOS user account start and stop VPN connections without entering an administrator password each time; it runs a protected copy of OpenConnect that only an administrator can modify.
   - Optional server certificate pinning (`pin-sha256`) for gateways that use a private corporate CA.
+- **Works Alongside System Proxies** — Does not block VPN connections when a system proxy is enabled.
 - **Reliable Background Operation** — Stays available in the Menu Bar when the window is closed, keeps active tunnels responsive across sleep/wake, detects leftover background tunnels, and cleanly restores routes and DNS on `Cmd+Q`.
 - **100% Local, Zero Telemetry** — No analytics, accounts, tracking, or external servers beyond the VPN gateways you configure.
 
