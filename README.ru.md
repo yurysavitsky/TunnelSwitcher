@@ -1,6 +1,6 @@
 # TunnelSwitcher
 
-[English](README.md) · [Русский](README.ru.md) · [Ключевые особенности](HIGHLIGHTS.ru.md) · [Скачать (последний релиз)](https://github.com/yurysavitsky/TunnelSwitcher/releases/latest)
+[English](README.md) · [Русский](README.ru.md) · [Сайт](https://yurysavitsky.github.io/tunnelswitcher/) · [Ключевые особенности](HIGHLIGHTS.ru.md) · [Скачать (последний релиз)](https://github.com/yurysavitsky/TunnelSwitcher/releases/latest)
 
 **Fast VPN Tunnel Switcher для macOS** — лёгкое нативное приложение для macOS (окно + Menu Bar) поверх **OpenConnect** (совместимое с Cisco AnyConnect и SAML v2 SSO), которое позволяет подключаться к корпоративному VPN одним тумблером без установки Cisco AnyConnect / Cisco Secure Client.
 
